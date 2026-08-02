@@ -95,4 +95,4 @@ This repository's own name was chosen by running the skill on itself.
 
 ## License
 
-No license file yet — add one before sharing publicly if you want others to reuse it.
+[MIT](LICENSE) © 2026 Abdul Munim — use it, fork it, ship it.
