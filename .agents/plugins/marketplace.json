@@ -1,0 +1,20 @@
+{
+  "name": "naming-gauntlet",
+  "interface": {
+    "displayName": "Naming Gauntlet"
+  },
+  "plugins": [
+    {
+      "name": "naming-gauntlet",
+      "source": {
+        "source": "local",
+        "path": "./plugins/naming-gauntlet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

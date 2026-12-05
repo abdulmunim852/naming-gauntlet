@@ -1,0 +1,14 @@
+{
+  "name": "naming-gauntlet-marketplace",
+  "description": "Naming Gauntlet plugin marketplace.",
+  "owner": {
+    "name": "Abdul Munim"
+  },
+  "plugins": [
+    {
+      "name": "naming-gauntlet",
+      "source": "./plugins/naming-gauntlet",
+      "description": "Generate and screen distinctive names with a research-backed naming workflow."
+    }
+  ]
+}

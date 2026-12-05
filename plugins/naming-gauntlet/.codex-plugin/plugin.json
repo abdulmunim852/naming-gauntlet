@@ -1,0 +1,14 @@
+{
+  "name": "naming-gauntlet",
+  "version": "1.0.0",
+  "description": "Generate and screen distinctive names with a research-backed naming workflow.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Naming Gauntlet",
+    "shortDescription": "Generate and screen names",
+    "longDescription": "A research-backed naming workflow for generating, evaluating, and screening distinctive names.",
+    "developerName": "Abdul Munim",
+    "category": "Productivity",
+    "capabilities": ["Generate names", "Evaluate naming candidates", "Screen name candidates"]
+  }
+}

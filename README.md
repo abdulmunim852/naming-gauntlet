@@ -28,12 +28,29 @@ git clone https://github.com/abdulmunim852/naming-gauntlet.git ~/.claude/skills/
 
 For a single project instead of globally, clone into `.claude/skills/` at the project root.
 
-That's the whole install. There is nothing to register or configure — Claude Code discovers any folder in `.claude/skills/` that contains a `SKILL.md`.
+That's the whole skill install. There is nothing to register or configure — Claude Code discovers any folder in `.claude/skills/` that contains a `SKILL.md`.
 
 Verify it loaded by asking Claude to list its skills, or just invoke it:
 
 ```
 /naming-gauntlet
+```
+
+### Install as plugins
+
+The repository also includes plugin packages and marketplaces for Codex and Claude Code.
+
+For Codex, add the repository marketplace, then install **Naming Gauntlet** from the Plugins Directory:
+
+```bash
+codex plugin marketplace add .
+```
+
+For Claude Code, add this repository as a marketplace and install the plugin:
+
+```text
+/plugin marketplace add <owner>/<repo>
+/plugin install naming-gauntlet@naming-gauntlet-marketplace
 ```
 
 ## How this skill is structured
